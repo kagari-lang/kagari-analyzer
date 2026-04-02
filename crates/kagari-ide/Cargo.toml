@@ -1,0 +1,9 @@
+[package]
+name = "kagari-ide"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+kagari-base-db.workspace = true
+kagari-vfs.workspace = true

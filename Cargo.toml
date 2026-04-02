@@ -1,0 +1,18 @@
+[workspace]
+members = [
+    "crates/kagari-analyzer",
+    "crates/kagari-base-db",
+    "crates/kagari-ide",
+    "crates/kagari-vfs",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+kagari-base-db = { path = "crates/kagari-base-db" }
+kagari-ide = { path = "crates/kagari-ide" }
+kagari-vfs = { path = "crates/kagari-vfs" }
